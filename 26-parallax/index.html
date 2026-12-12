@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasath's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-back">
+    <nav class="navbar">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </nav>
+</div>
+    <!-- Hero Section -->
+    <div class="hero">
+        
+        <div class="layer">
+            <img src="images/0.png">
+        </div>
+        <div class="layer">
+            <img src="images/1.png">
+        </div>
+        <div class="layer">
+            <img src="images/2.png">
+        </div>
+        <div class="layer">
+            <img src="images/3.png">
+        </div>
+        <div class="layer">
+            <img src="images/4.png">
+        </div>
+        <div class="layer">
+            <img src="images/5.png">
+        </div>
+        <div class="layer">
+            <img src="images/6.png">
+        </div>
+        <div class="layer">
+            <img src="images/7.png">
+        </div>
+        <div class="layer">
+            <img src="images/8.png">
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-photo">
+                    <img src="images/profile.jpg" alt="Prasath's Photo">
+                </div>
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>Hi, I’m Prasath! 🎓 I’m a postgraduate student with expertise in IoT 🌐, machine learning 🤖, and innovative project development 🚀. I thrive on building solutions that solve real-world problems 🌍 and improve lives ✨</p>
+                </div>
+            </div>
+        </section>
+        
+    
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2>Skills</h2>
+        
+                <!-- Programming Carousel -->
+                <h3>Programming</h3>
+                <div class="carousel programming-carousel">
+                    <div><img src="images/python.png" alt="Python"></div>
+                    <div><img src="images/javascript.png" alt="JavaScript"></div>
+                    <div><img src="images/c.png" alt="C"></div>
+                </div>
+        
+                <!-- IoT Carousel -->
+                <h3>IoT</h3>
+                <div class="carousel iot-carousel">
+                    <div><img src="images/esp32.png" alt="ESP32"></div>
+                    <div><img src="images/esp8266.png" alt="ESP8266"></div>
+                    <div><img src="images/arduino.png" alt="Arduino"></div>
+                </div>
+        
+                <!-- Machine Learning Carousel -->
+                <h3>Machine Learning</h3>
+                <div class="carousel ml-carousel">
+                    <div><img src="images/yolo.png" alt="YOLO"></div>
+                    <div><img src="images/resnet50.png" alt="ResNet50"></div>
+                </div>
+        
+                <!-- Web Development Carousel -->
+                <h3>Web Development</h3>
+                <div class="carousel web-carousel">
+                    <div><img src="images/flask.png" alt="Flask"></div>
+                    <div><img src="images/html.png" alt="HTML"></div>
+                    <div><img src="images/css.png" alt="CSS"></div>
+                </div>
+        
+                <!-- Database Management Carousel -->
+                <h3>Database Management</h3>
+                <div class="carousel db-carousel">
+                    <div><img src="images/mysql.png" alt="MySQL"></div>
+                    <div><img src="images/firebase.png" alt="Firebase"></div>
+                </div>
+            </div>
+        </section>
+        
+        
+    
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project">
+                    <h3>Helmet Detection and Number Plate Extraction</h3>
+                    <p>A YOLO-based real-time system to detect helmet usage and identify vehicle license plates, ensuring road safety compliance.</p>
+                </div>
+                <div class="project">
+                    <h3>Home Surveillance System</h3>
+                    <p>Developed a smart home monitoring system using ESP8266, PIR sensors, and cameras for real-time intrusion detection.</p>
+                </div>
+                <div class="project">
+                    <h3>Plant Disease Detection</h3>
+                    <p>Created a machine learning model to identify plant diseases from images, helping farmers make informed decisions.</p>
+                </div>
+                <div class="project">
+                    <h3>BioWhizz</h3>
+                    <p>A sustainable project for biogas generation and manure production using organic waste.</p>
+                </div>
+                <div class="project">
+                    <h3>Content Extraction Chrome Extension</h3>
+                    <p>Designed a Chrome extension to extract webpage content and store it in Firebase for research purposes.</p>
+                </div>
+            </div>
+        </section>
+    
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <p>Email: prasath@example.com</p>
+                <p>GitHub: <a href="#">github.com/prasath</a></p>
+                <p>LinkedIn: <a href="#">linkedin.com/in/prasath</a></p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas width="800" height="600" class="confetti-canvas"></canvas>
+    <button id="toTopButton">↑</button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
